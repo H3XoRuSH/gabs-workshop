@@ -12,13 +12,25 @@ interface Props {
   tag?: string;
   /** optional title rendered in display type */
   title?: string;
+  /** heading level for title (default h3; use h2 in Hero) */
+  headingTag?: 'h2' | 'h3' | 'h4';
   /** when set, the whole card becomes a link (stretched-link pattern) */
   href?: string;
   external?: boolean;
   ariaLabel?: string;
 }
 
-const { accent = 'red', class: className, tag, title, href, external = false, ariaLabel } = Astro.props;
+const {
+  accent = 'red',
+  class: className,
+  tag,
+  title,
+  headingTag = 'h3',
+  href,
+  external = false,
+  ariaLabel,
+} = Astro.props;
+const Heading = headingTag;
 const linkAttrs = {
   target: external ? '_blank' : undefined,
   rel: external ? 'noopener noreferrer' : undefined,
@@ -27,7 +39,7 @@ const linkAttrs = {
 
 <article class:list={['card', `accent-${accent}`, className]}>
   {tag && <p class="card-meta">{tag}</p>}
-  {title && <h3 class="card-title">{title}</h3>}
+  {title && <Heading class="card-title">{title}</Heading>}
   <slot />
   {
     href && (

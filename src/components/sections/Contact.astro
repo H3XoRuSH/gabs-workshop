@@ -5,7 +5,7 @@ import Card from '../Card.astro';
 
 // base with trailing slash: "/" in dev, "/gabs-workshop/" on GitHub Pages
 const base = import.meta.env.BASE_URL === '/' ? '/' : `${import.meta.env.BASE_URL}/`;
-const cvPath = `${base}CV%20-%20Samonte%2C%20Rae%20Gabriel.pdf`;
+const cvPath = `${base}CV%20-%20Samonte,%20Rae%20Gabriel.pdf`;
 ---
 
 <section id="contact" class="section">
@@ -21,18 +21,19 @@ const cvPath = `${base}CV%20-%20Samonte%2C%20Rae%20Gabriel.pdf`;
           Hiring, collaborating, or want a rematch on the arcade? These are the fastest
           ways to reach me.
         </p>
+        <p class="contact-email">samontegabriel2001@gmail.com</p>
         <div class="contact-actions">
           <a class="btn btn--red" href={cvPath} download="Samonte-Rae-Gabriel-CV.pdf">
-            Download Resume / CV ↓
+            Download Resume / CV <span aria-hidden="true">↓</span>
           </a>
           <a class="btn" href="mailto:samontegabriel2001@gmail.com">
-            Email ↗
+            Email
           </a>
           <a class="btn" href="https://github.com/H3XoRuSH" target="_blank" rel="noopener noreferrer">
-            GitHub ↗
+            GitHub <span aria-hidden="true">↗</span>
           </a>
           <a class="btn btn--ink" href="https://www.linkedin.com/in/gabsamonte614" target="_blank" rel="noopener noreferrer">
-            LinkedIn ↗
+            LinkedIn <span aria-hidden="true">↗</span>
           </a>
         </div>
       </Card>
@@ -47,6 +48,15 @@ const cvPath = `${base}CV%20-%20Samonte%2C%20Rae%20Gabriel.pdf`;
 
   .contact-line {
     font-size: 0.94rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .contact-email {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 0 0 1rem;
+    user-select: all;
   }
 
   .contact-actions {

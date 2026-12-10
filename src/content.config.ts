@@ -26,7 +26,7 @@ const projects = defineCollection({
     link: z.string().url().optional(),
     /** source repo link */
     repo: z.string().url().optional(),
-    /** true = gets a full card in the main showcase (max 5); false = compact "more builds" strip */
+    /** true = gets a full card in the main showcase; false = compact "more builds" strip */
     featured: z.boolean().default(true),
     /** sort order inside the featured grid */
     order: z.number().default(0),

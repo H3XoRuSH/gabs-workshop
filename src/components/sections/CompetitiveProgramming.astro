@@ -6,7 +6,8 @@ import Card from '../Card.astro';
 const cpCode = `// origin: NOI.PH, high school
 // ongoing: Codeforces + AtCoder
 while (contest.exists()) {
-  solve(); // "one more problem" — famous last words
+  // "one more problem" — famous last words
+  solve();
 }`;
 ---
 
@@ -24,13 +25,13 @@ while (contest.exists()) {
           with NOI.PH back in high school — the habit stuck, and the algorithmic instincts
           show up in everything else I build.
         </p>
-        <pre class="cp-code">{cpCode}</pre>
+        <pre class="cp-code" tabindex="0" aria-label="Competitive programming loop snippet">{cpCode}</pre>
         <div class="cp-links">
           <a class="btn" href="https://codeforces.com/profile/H3XoRuSH" target="_blank" rel="noopener noreferrer">
-            Codeforces ↗
+            Codeforces <span aria-hidden="true">↗</span>
           </a>
           <a class="btn btn--ink" href="https://atcoder.jp/users/H3XoRuSH" target="_blank" rel="noopener noreferrer">
-            AtCoder ↗
+            AtCoder <span aria-hidden="true">↗</span>
           </a>
         </div>
       </Card>
