@@ -4,7 +4,7 @@ blurb: Mobile-first, real-time multiplayer micro-party game built to end barkada
 stack: [Next.js]
 accent: red
 dates: Nov 2026
-link: https://kahit-saan-lilac.vercel.app/
+link: https://kahit-saan.bygab.dev/
 repo: https://github.com/H3XoRuSH/kahit-saan
 featured: false
 order: 16

@@ -4,7 +4,7 @@ blurb: Mobile-first Filipino party game hub featuring No Touching Lips, Tumpakne
 stack: [Vue]
 accent: green
 dates: Dec 2026
-link: https://h3xorush.github.io/gab-party-games/
+link: https://party-games.bygab.dev/
 repo: https://github.com/H3XoRuSH/gab-party-games
 featured: false
 order: 17

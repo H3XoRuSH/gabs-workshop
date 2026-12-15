@@ -7,7 +7,7 @@ solution: A real-time multiplayer arcade with 11 games (Black Hole, Connect Four
 stack: [Vue 3, Vite, TailwindCSS, Node.js, Express, Socket.io]
 accent: red
 dates: Sep 2025 – present
-link: https://gabs-arcade.xyz
+link: https://arcade.bygab.dev/
 repo: https://github.com/H3XoRuSH/black-hole
 featured: true
 order: 1
