@@ -56,7 +56,7 @@ a hiring-manager-facing bar, not just a "fun stuff I built" bar.
 
 ## Signature concept
 Borrow the real visual language of Gab's own live project, **Gab's Arcade**
-(gabs-arcade.xyz), instead of inventing a new aesthetic. That site already has a strong,
+(arcade.bygab.dev), instead of inventing a new aesthetic. That site already has a strong,
 consistent neo-brutalist identity:
 - Warm off-white background (~#F5F1E8) with a subtle dotted-grid texture
 - Hard, offset drop-shadows (not blurred) on cards and buttons — no soft/glow shadows anywhere
@@ -113,7 +113,7 @@ skin bolted onto a resume.
        Word Chain, Pictionary, Pattern Hunt). Vue 3 + Vite + TailwindCSS front-end,
        Node.js + Express + Socket.io backend. Neo-brutalist design, page transitions,
        confetti — as a deliberate identity, not decoration.
-     - Live link: gabs-arcade.xyz. Metric to request from Gab if available: rooms
+     - Live link: arcade.bygab.dev. Metric to request from Gab if available: rooms
        hosted / concurrent players / games played, if he's tracked any of this.
    - **cam-no-map** (Camarines Norte Interactive Map, Jan–May 2023, UP Diliman)
      - Problem: Camarines Norte tourism info was scattered, making trip-planning hard.
@@ -235,7 +235,7 @@ skin bolted onto a resume.
 --font-body: 'Inter', sans-serif;
 --font-mono: 'JetBrains Mono', monospace;
 ```
-(Agent: pull exact colors from a screenshot of gabs-arcade.xyz if available, rather than
+(Agent: pull exact colors from a screenshot of arcade.bygab.dev if available, rather than
 guessing — these are close approximations from the provided screenshot.)
 
 ## Tech setup

@@ -1,7 +1,7 @@
 # Gab's Workshop
 
 Portfolio site for Rae Gabriel "Gab" Samonte — built with [Astro](https://astro.build).
-Neo-brutalist design language shared with [gabs-arcade.xyz](https://gabs-arcade.xyz):
+Neo-brutalist design language shared with [arcade.bygab.dev](https://arcade.bygab.dev):
 warm off-white + dotted grid, hard offset shadows, thick black borders, bold all-caps
 display type, color-coded card accents.
 
